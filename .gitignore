@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# venv
+.venv/
+
+# uv
+uv.lock
+
+# Log files
+sessions.csv
+
+# IDE
+.vscode/
+.idea/
